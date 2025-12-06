@@ -1,0 +1,175 @@
+html{
+            background-color: rgb(0, 0, 0);
+        }
+        header{
+            display: grid;
+            grid-template-columns: 1fr 5fr 3fr;
+            align-items: center;
+            background-color: transparent;
+            color:red;
+            font-size:auto;
+            font-weight:bold;
+            padding:1px;
+        }
+        header .Logo_box{
+            margin-left:20px;
+            float:left;
+            font-size: 64px;
+            color: red;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+        }
+        header .custom_grid{
+            display:grid;
+            grid-template-columns: repeat(6,12fr);
+            font-size: 18px;
+            color: aliceblue;
+            text-align: center;
+            margin-right: auto;
+            cursor: pointer;
+        }
+        header .custom_grid div:hover{
+            color: rgb(147, 147, 147);
+            font-weight: bold;
+            transition: color 0.3s, font-weight 0.3s;
+        }
+        header .misclleanous{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            justify-content: space-around;
+            align-items: center;
+            margin-right: 20px;
+            gap:15px;
+            cursor: pointer;
+        }
+        header .misclleanous img:hover{
+            transform: scale(1.1);
+            transition: transform 0.3s;
+        }
+        main{
+            height:1000px;
+        }
+        main .Display{
+            margin-top:10px;
+            height: 700px;
+            background-color: blue;
+        }
+        .text.overlay{
+            position: absolute;
+            top: 350px;
+            left: 50px;
+        }
+        .Title{
+            color: white;
+            font-size: 50px;
+            font-weight: bold;
+        }
+        .Description{
+            color: white;
+            font-size: 20px;
+        }
+        .Top_box{
+            display: inline-block;
+            background-color: red;
+            color: white;
+            padding: 5px 10px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .Number{
+            display: inline-block;
+            background-color: transparent;
+            color: white;
+            padding: 5px 10px;
+            font-weight: bold;
+            margin-left: 10px;
+            font-size: 32px;
+        }
+        .Content-box{
+            width: 300px;
+            margin-top: 20px;
+            gap:5px;
+        }
+        .buttons{
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        .Play_button, .More_info_button{
+            display: inline-block;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .Play_button{
+            background-color: white;
+            color: black;
+        }
+        .Play_button:hover{
+            background-color: rgba(255, 255, 255, 0.7);
+            color: black;
+        }
+        .More_info_button{
+            background-color: rgba(109, 109, 110, 0.7);
+            color: white;
+        }
+        .More_info_button:hover{
+            background-color: rgba(109, 109, 110, 0.4);
+            color: white;
+        }
+        .dropdown{
+            display:None;
+            background-color: black;
+            color: white;
+            font-size:16px;
+            font-weight: bolder;
+        }
+        .misclleanous:hover .dropdown{
+            display:block;
+            position: absolute;
+
+        }
+        .dropdown ul li{
+            display:block;
+
+        }
+        .dropdown ul li:hover{
+            background-color: grey;
+        }
+        .Top_pic{
+            color:white;
+            font-size:20px;
+        }
+        .Movies{
+            display:grid;
+            grid-template-columns: repeat(5,1fr);
+            background-color: rgb(66, 67, 67);
+            width:900;
+            scroll-behavior: smooth;
+        }
+        .Movies :nth-child(1){
+            width: 224.8px;
+            height:120px;
+            cursor:pointer;
+        }
+        .Movies :nth-child(2){
+            width:224.8px;
+            height: 120px;;
+            cursor:pointer;
+        }
+        .Movies :nth-child(1){
+            width: 224.8px;
+            height: 120px;
+            cursor:pointer;
+        }
+        .Movies :nth-child(2){
+            width:224.8px;
+            height:120px;
+            cursor:pointer;
+        }
+        .Movies :nth-child(2){
+            width:224.8px;
+            height:120px;
+            cursor:pointer;
+        }
